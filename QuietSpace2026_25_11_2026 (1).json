@@ -1,0 +1,1138 @@
+{
+  "collections": {
+    "QuietSpace2026.Alerta": {
+      "ns": "QuietSpace2026.Alerta",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Ale_Estado",
+          "Ale_FechaAtencion",
+          "Ale_FechaHoraGeneracion",
+          "Ale_ID",
+          "Med_ID",
+          "TipA_ID"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Ale_Estado": {
+            "bsonType": "string"
+          },
+          "Ale_FechaAtencion": {
+            "bsonType": "date"
+          },
+          "Ale_FechaHoraGeneracion": {
+            "bsonType": "date"
+          },
+          "Ale_ID": {
+            "bsonType": "string"
+          },
+          "Med_ID": {
+            "bsonType": "string"
+          },
+          "TipA_ID": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Asignacion_Espacio": {
+      "ns": "QuietSpace2026.Asignacion_Espacio",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "AsE_Estado",
+          "AsE_FechaFin",
+          "AsE_FechaInicio",
+          "AsE_ID",
+          "Esp_ID",
+          "Usu_ID"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "AsE_Estado": {
+            "bsonType": "string"
+          },
+          "AsE_FechaFin": {
+            "bsonType": "date"
+          },
+          "AsE_FechaInicio": {
+            "bsonType": "date"
+          },
+          "AsE_ID": {
+            "bsonType": "string"
+          },
+          "Esp_ID": {
+            "bsonType": "string"
+          },
+          "Usu_ID": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.CanalNotificacion": {
+      "ns": "QuietSpace2026.CanalNotificacion",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Can_Descripcion",
+          "Can_Estado",
+          "Can_ID",
+          "Can_Nombre"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Can_Descripcion": {
+            "bsonType": "string"
+          },
+          "Can_Estado": {
+            "bsonType": "string"
+          },
+          "Can_ID": {
+            "bsonType": "string"
+          },
+          "Can_Nombre": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.DispositivoIndicador": {
+      "ns": "QuietSpace2026.DispositivoIndicador",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Dis_CodigoSerie",
+          "Dis_Estado",
+          "Dis_FechaInstalacin",
+          "Dis_ID",
+          "Dis_Tipo",
+          "Esp_ID"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Dis_CodigoSerie": {
+            "bsonType": "string"
+          },
+          "Dis_Estado": {
+            "bsonType": "string"
+          },
+          "Dis_FechaInstalacin": {
+            "bsonType": "date"
+          },
+          "Dis_ID": {
+            "bsonType": "string"
+          },
+          "Dis_Tipo": {
+            "bsonType": "string"
+          },
+          "Esp_ID": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Espacio": {
+      "ns": "QuietSpace2026.Espacio",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Esp_Capacidad",
+          "Esp_Estado",
+          "Esp_ID",
+          "Esp_Nombre",
+          "Sed_ID",
+          "Tip_ID"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Esp_Capacidad": {
+            "bsonType": "int"
+          },
+          "Esp_Estado": {
+            "bsonType": "string"
+          },
+          "Esp_ID": {
+            "bsonType": "string"
+          },
+          "Esp_Nombre": {
+            "bsonType": "string"
+          },
+          "Sed_ID": {
+            "bsonType": "string"
+          },
+          "Tip_ID": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.FranjaHoraria": {
+      "ns": "QuietSpace2026.FranjaHoraria",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Fra_HoraFin",
+          "Fra_HoraInicio",
+          "Fra_ID",
+          "Fra_Nombre"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Fra_HoraFin": {
+            "bsonType": "string"
+          },
+          "Fra_HoraInicio": {
+            "bsonType": "string"
+          },
+          "Fra_ID": {
+            "bsonType": "string"
+          },
+          "Fra_Nombre": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Mantenimiento": {
+      "ns": "QuietSpace2026.Mantenimiento",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Man_Estado",
+          "Man_FechaProgramada",
+          "Man_FechaRealizada",
+          "Man_ID",
+          "Man_Observacion",
+          "Man_Tipo",
+          "Sen_ID"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Man_Estado": {
+            "bsonType": "string"
+          },
+          "Man_FechaProgramada": {
+            "bsonType": "date"
+          },
+          "Man_FechaRealizada": {
+            "bsonType": "date"
+          },
+          "Man_ID": {
+            "bsonType": "string"
+          },
+          "Man_Observacion": {
+            "bsonType": "string"
+          },
+          "Man_Tipo": {
+            "bsonType": "string"
+          },
+          "Sen_ID": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Medicion": {
+      "ns": "QuietSpace2026.Medicion",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Med_FechaHora",
+          "Med_ID",
+          "Med_NivelDB",
+          "Sen_ID",
+          "Umb_ID"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Med_FechaHora": {
+            "bsonType": "date"
+          },
+          "Med_ID": {
+            "bsonType": "string"
+          },
+          "Med_NivelDB": {
+            "bsonType": "int"
+          },
+          "Sen_ID": {
+            "bsonType": "string"
+          },
+          "Umb_ID": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.ModeloSensor": {
+      "ns": "QuietSpace2026.ModeloSensor",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Mod_Estado",
+          "Mod_Fabricante",
+          "Mod_FrecuenciaMuestreoSeg",
+          "Mod_ID",
+          "Mod_Nombre",
+          "Mod_PrecisionDB",
+          "Mod_RangoMaxDB",
+          "Mod_RangoMinDB"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Mod_Estado": {
+            "bsonType": "string"
+          },
+          "Mod_Fabricante": {
+            "bsonType": "string"
+          },
+          "Mod_FrecuenciaMuestreoSeg": {
+            "bsonType": "int"
+          },
+          "Mod_ID": {
+            "bsonType": "string"
+          },
+          "Mod_Nombre": {
+            "bsonType": "string"
+          },
+          "Mod_PrecisionDB": {
+            "bsonType": "double"
+          },
+          "Mod_RangoMaxDB": {
+            "bsonType": "int"
+          },
+          "Mod_RangoMinDB": {
+            "bsonType": "int"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Notificacion": {
+      "ns": "QuietSpace2026.Notificacion",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Ale_ID",
+          "Can_ID",
+          "Not_Enviada",
+          "Not_FechaEnvio",
+          "Not_ID"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Ale_ID": {
+            "bsonType": "string"
+          },
+          "Can_ID": {
+            "bsonType": "string"
+          },
+          "Not_Enviada": {
+            "bsonType": "bool"
+          },
+          "Not_FechaEnvio": {
+            "bsonType": "date"
+          },
+          "Not_ID": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Prediccion": {
+      "ns": "QuietSpace2026.Prediccion",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Pre_Confianza",
+          "Pre_FechaGeneracion",
+          "Pre_FechaObjetivo",
+          "Pre_ID",
+          "Pre_ModeloVersion",
+          "Pre_NivelEstimadoDB"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Pre_Confianza": {
+            "bsonType": "double"
+          },
+          "Pre_FechaGeneracion": {
+            "bsonType": "date"
+          },
+          "Pre_FechaObjetivo": {
+            "bsonType": "date"
+          },
+          "Pre_ID": {
+            "bsonType": "string"
+          },
+          "Pre_ModeloVersion": {
+            "bsonType": "string"
+          },
+          "Pre_NivelEstimadoDB": {
+            "bsonType": "int"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Reporte": {
+      "ns": "QuietSpace2026.Reporte",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "AsE_ID",
+          "Rep_FechaFin",
+          "Rep_FechaGeneracion",
+          "Rep_FechaInicio",
+          "Rep_ID",
+          "Rep_NivelMaximoDB",
+          "Rep_NivelPromedioDB",
+          "Rep_TipoPeriodo",
+          "Rep_TotalAlertas"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "AsE_ID": {
+            "bsonType": "string"
+          },
+          "Rep_FechaFin": {
+            "bsonType": "date"
+          },
+          "Rep_FechaGeneracion": {
+            "bsonType": "date"
+          },
+          "Rep_FechaInicio": {
+            "bsonType": "date"
+          },
+          "Rep_ID": {
+            "bsonType": "string"
+          },
+          "Rep_NivelMaximoDB": {
+            "bsonType": "int"
+          },
+          "Rep_NivelPromedioDB": {
+            "bsonType": "double"
+          },
+          "Rep_TipoPeriodo": {
+            "bsonType": "string"
+          },
+          "Rep_TotalAlertas": {
+            "bsonType": "int"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Rol": {
+      "ns": "QuietSpace2026.Rol",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Rol_Descripcion",
+          "Rol_ID",
+          "Rol_Nombre"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Rol_Descripcion": {
+            "bsonType": "string"
+          },
+          "Rol_ID": {
+            "bsonType": "string"
+          },
+          "Rol_Nombre": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Sede": {
+      "ns": "QuietSpace2026.Sede",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Sed_Direccion",
+          "Sed_Distrito",
+          "Sed_Estado",
+          "Sed_ID",
+          "Sed_Nombre"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Sed_Direccion": {
+            "bsonType": "string"
+          },
+          "Sed_Distrito": {
+            "bsonType": "string"
+          },
+          "Sed_Estado": {
+            "bsonType": "string"
+          },
+          "Sed_ID": {
+            "bsonType": "string"
+          },
+          "Sed_Nombre": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Sensor": {
+      "ns": "QuietSpace2026.Sensor",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Esp_ID",
+          "Mod_ID",
+          "Sen_CodigoSerie",
+          "Sen_Estado",
+          "Sen_FechaInstalacion",
+          "Sen_ID"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Esp_ID": {
+            "bsonType": "string"
+          },
+          "Mod_ID": {
+            "bsonType": "string"
+          },
+          "Sen_CodigoSerie": {
+            "bsonType": "string"
+          },
+          "Sen_Estado": {
+            "bsonType": "string"
+          },
+          "Sen_FechaInstalacion": {
+            "bsonType": "date"
+          },
+          "Sen_ID": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.SesionClase": {
+      "ns": "QuietSpace2026.SesionClase",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "AsE_ID",
+          "Ses_Estado",
+          "Ses_FechaHoraFin",
+          "Ses_FechaHoraInicio",
+          "Ses_ID",
+          "Ses_Nombre"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "AsE_ID": {
+            "bsonType": "string"
+          },
+          "Ses_Estado": {
+            "bsonType": "string"
+          },
+          "Ses_FechaHoraFin": {
+            "bsonType": "date"
+          },
+          "Ses_FechaHoraInicio": {
+            "bsonType": "date"
+          },
+          "Ses_ID": {
+            "bsonType": "string"
+          },
+          "Ses_Nombre": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.TipoAlerta": {
+      "ns": "QuietSpace2026.TipoAlerta",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "TipA_Descripcion",
+          "TipA_ID",
+          "TipA_Nombre",
+          "TipA_PorcentajeUmbral",
+          "TipoA_Estado"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "TipA_Descripcion": {
+            "bsonType": "string"
+          },
+          "TipA_ID": {
+            "bsonType": "string"
+          },
+          "TipA_Nombre": {
+            "bsonType": "string"
+          },
+          "TipA_PorcentajeUmbral": {
+            "bsonType": "int"
+          },
+          "TipoA_Estado": {
+            "bsonType": "string"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.TipoEspacio": {
+      "ns": "QuietSpace2026.TipoEspacio",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Tip_Descripcion",
+          "Tip_Estado",
+          "Tip_ID",
+          "Tip_Nombre",
+          "Tip_UmbralReferencialDB"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Tip_Descripcion": {
+            "bsonType": "string"
+          },
+          "Tip_Estado": {
+            "bsonType": "string"
+          },
+          "Tip_ID": {
+            "bsonType": "string"
+          },
+          "Tip_Nombre": {
+            "bsonType": "string"
+          },
+          "Tip_UmbralReferencialDB": {
+            "bsonType": "int"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Umbral": {
+      "ns": "QuietSpace2026.Umbral",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Fra_ID",
+          "Pre_ID",
+          "Umb_FechaCalculo",
+          "Umb_ID",
+          "Umb_NivelMaximoDB",
+          "Umb_Origen",
+          "Umb_Vigente"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Fra_ID": {
+            "bsonType": "string"
+          },
+          "Pre_ID": {
+            "bsonType": "string"
+          },
+          "Umb_FechaCalculo": {
+            "bsonType": "date"
+          },
+          "Umb_ID": {
+            "bsonType": "string"
+          },
+          "Umb_NivelMaximoDB": {
+            "bsonType": "int"
+          },
+          "Umb_Origen": {
+            "bsonType": "string"
+          },
+          "Umb_Vigente": {
+            "bsonType": "bool"
+          }
+        }
+      }
+    },
+    "QuietSpace2026.Usuario": {
+      "ns": "QuietSpace2026.Usuario",
+      "jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "_id",
+          "Rol_ID",
+          "Usu_Apellido",
+          "Usu_CodigoInsti",
+          "Usu_Contrasena",
+          "Usu_Correo",
+          "Usu_Estado",
+          "Usu_FechaRegistro",
+          "Usu_ID",
+          "Usu_Nombre"
+        ],
+        "properties": {
+          "_id": {
+            "bsonType": "objectId"
+          },
+          "Rol_ID": {
+            "bsonType": "string"
+          },
+          "Usu_Apellido": {
+            "bsonType": "string"
+          },
+          "Usu_CodigoInsti": {
+            "bsonType": "string"
+          },
+          "Usu_Contrasena": {
+            "bsonType": "string"
+          },
+          "Usu_Correo": {
+            "bsonType": "string"
+          },
+          "Usu_Estado": {
+            "bsonType": "string"
+          },
+          "Usu_FechaRegistro": {
+            "bsonType": "date"
+          },
+          "Usu_ID": {
+            "bsonType": "string"
+          },
+          "Usu_Nombre": {
+            "bsonType": "string"
+          }
+        }
+      }
+    }
+  },
+  "relationships": [
+    {
+      "id": "ed2d730d-f0c2-44f0-8a58-c8fb32445d64",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Usuario",
+          "cardinality": null,
+          "fields": [
+            "Rol_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Rol",
+          "cardinality": 1,
+          "fields": [
+            "Rol_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "d9acd761-d973-49bf-a5bc-c8448cc3fa3e",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Asignacion_Espacio",
+          "cardinality": null,
+          "fields": [
+            "Usu_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Usuario",
+          "cardinality": 1,
+          "fields": [
+            "Usu_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "387cf8b8-fbb9-41d9-9c16-9ab705a73d04",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Reporte",
+          "cardinality": null,
+          "fields": [
+            "AsE_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Asignacion_Espacio",
+          "cardinality": 1,
+          "fields": [
+            "AsE_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "3643a19f-ce61-4be3-887b-0ab3e35b6c5e",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Asignacion_Espacio",
+          "cardinality": null,
+          "fields": [
+            "Esp_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Espacio",
+          "cardinality": 1,
+          "fields": [
+            "Esp_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "579932de-6f04-4996-b6c7-d69ee67166da",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Espacio",
+          "cardinality": null,
+          "fields": [
+            "Tip_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.TipoEspacio",
+          "cardinality": 1,
+          "fields": [
+            "Tip_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "2e99d319-45b9-4f00-aa2a-fb9295d621d1",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.DispositivoIndicador",
+          "cardinality": null,
+          "fields": [
+            "Esp_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Espacio",
+          "cardinality": 1,
+          "fields": [
+            "Esp_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "07df5e05-5493-464d-889d-d23b5f0f3c2d",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.SesionClase",
+          "cardinality": null,
+          "fields": [
+            "AsE_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Asignacion_Espacio",
+          "cardinality": 1,
+          "fields": [
+            "AsE_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "0a85e4c1-392c-412a-a5fa-bede95b98374",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Espacio",
+          "cardinality": null,
+          "fields": [
+            "Sed_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Sede",
+          "cardinality": 1,
+          "fields": [
+            "Sed_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "bc70f469-f417-49d6-9083-f88df3596f5b",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Sensor",
+          "cardinality": null,
+          "fields": [
+            "Esp_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Espacio",
+          "cardinality": 1,
+          "fields": [
+            "Esp_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "49b202f6-405c-4b2c-9a40-43e3cab3ed1a",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Sensor",
+          "cardinality": null,
+          "fields": [
+            "Mod_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.ModeloSensor",
+          "cardinality": 1,
+          "fields": [
+            "Mod_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "1fa64f8b-d32c-4908-aa59-804b3440cec9",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Mantenimiento",
+          "cardinality": null,
+          "fields": [
+            "Sen_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Sensor",
+          "cardinality": 1,
+          "fields": [
+            "Sen_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "8aa1cc09-fe55-420c-a2cc-b27978143afd",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Medicion",
+          "cardinality": null,
+          "fields": [
+            "Sen_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Sensor",
+          "cardinality": 1,
+          "fields": [
+            "Sen_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "18e04d8c-4620-4582-8707-45cd4fc0a40c",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Alerta",
+          "cardinality": null,
+          "fields": [
+            "Med_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Medicion",
+          "cardinality": 1,
+          "fields": [
+            "Med_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "53b74df1-b5f5-455c-8205-82ab9d83c7f0",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Notificacion",
+          "cardinality": null,
+          "fields": [
+            "Ale_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Alerta",
+          "cardinality": 1,
+          "fields": [
+            "Ale_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "7b03e479-5eb9-4a40-a5bf-87634fff24c3",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Notificacion",
+          "cardinality": null,
+          "fields": [
+            "Can_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.CanalNotificacion",
+          "cardinality": 1,
+          "fields": [
+            "Can_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "7d5b1e79-eb02-4820-83de-11abd8521568",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Medicion",
+          "cardinality": null,
+          "fields": [
+            "Umb_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Umbral",
+          "cardinality": 1,
+          "fields": [
+            "Umb_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "fff4378e-6aff-430f-ae1c-a28b0b7f3379",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Umbral",
+          "cardinality": null,
+          "fields": [
+            "Fra_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.FranjaHoraria",
+          "cardinality": 1,
+          "fields": [
+            "Fra_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "6489c86d-cbd6-4a2c-becb-5eff3e63c70d",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Umbral",
+          "cardinality": null,
+          "fields": [
+            "Pre_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.Prediccion",
+          "cardinality": 1,
+          "fields": [
+            "Pre_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    },
+    {
+      "id": "1abd4e52-9bf9-43f1-b55f-c0455f472a0f",
+      "relationship": [
+        {
+          "ns": "QuietSpace2026.Alerta",
+          "cardinality": null,
+          "fields": [
+            "TipA_ID"
+          ]
+        },
+        {
+          "ns": "QuietSpace2026.TipoAlerta",
+          "cardinality": 1,
+          "fields": [
+            "TipA_ID"
+          ]
+        }
+      ],
+      "isInferred": false
+    }
+  ]
+}
